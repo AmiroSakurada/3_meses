@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f0c1a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>Pra você, Karol 💌</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+  <div class="bg-overlay"></div>
+
+  <main class="container">
+    <!-- ========== TELA INICIAL ========== -->
+    <section class="screen" id="screen-lock">
+      <div class="envelope-wrapper" id="envelopeWrapper">
+        <div class="envelope" id="envelope">
+          <div class="envelope-shadow"></div>
+          <div class="envelope-back"></div>
+          <div class="envelope-pocket"></div>
+          <div class="envelope-flap" id="flap"></div>
+          <div class="wax-seal" id="waxSeal">
+            <span>K</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lock-content" id="lockContent">
+        <h1 class="title">Karol</h1>
+        <p class="subtitle">tem uma cartinha esperando por você</p>
+
+        <div class="hints-section">
+          <p class="hints-title">🔐 Charadas pra descobrir a senha</p>
+          <div class="hints-cards">
+            <div class="hint-card">
+              <span class="hint-num">1</span>
+              <p>Onze vezes cinco… e o resultado é a senha</p>
+            </div>
+            <div class="hint-card">
+              <span class="hint-num">2</span>
+              <p>Se juntar os dedos das duas mãos, chega exatamente em mim</p>
+            </div>
+            <div class="hint-card">
+              <span class="hint-num">3</span>
+              <p>Dois números iguais que, somados, dão dez</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="input-group">
+          <input
+            type="text"
+            id="passwordInput"
+            placeholder="Digite a senha..."
+            maxlength="2"
+            autocomplete="off"
+            autocapitalize="off"
+            inputmode="numeric"
+            enterkeyhint="go"
+          />
+          <button id="btnOpen" class="btn-primary" type="button">
+            <span class="btn-text">Abrir carta</span>
+            <span class="btn-shine"></span>
+          </button>
+        </div>
+
+        <p class="error-msg" id="errorMsg">Hmm... ainda não é essa 💔</p>
+      </div>
+    </section>
+
+    <!-- ========== CARTA ABERTA ========== -->
+    <section class="screen letter-screen" id="screen-letter">
+      <div class="letter" id="letter">
+        <div class="letter-inner">
+          <div class="letter-header">
+            <span class="date-badge">3 meses</span>
+            <h2>Pra minha fotógrafa favorita</h2>
+          </div>
+
+          <div class="letter-body">
+            <p class="greeting">Karol,</p>
+
+            <p>
+              Faz três meses que você virou meu lugar favorito no mundo.
+              Ainda pego eu mesmo sorrindo sozinho lembrando do jeito que você
+              arruma a câmera antes de tirar uma foto — como se cada clique
+              fosse importante demais pra ser feito de qualquer jeito.
+            </p>
+
+            <p>
+              Você enxerga luz onde muita gente só vê sombra.
+              E de algum jeito você também me fez enxergar as coisas com mais
+              cor, mais intenção e mais vontade de ficar.
+            </p>
+
+            <div class="photo-frame">
+              <img src="assets/foto.png" alt="Eu e você" id="couplePhoto" width="400" height="260" />
+              <div class="photo-caption">um dos meus frames preferidos</div>
+            </div>
+
+            <p>
+              Obrigado por me deixar fazer parte das suas fotos,
+              das suas histórias, dos seus silêncios confortáveis
+              e das suas risadas altas.
+            </p>
+
+            <p>
+              Que a gente continue colecionando momentos
+              que merecem ser revelados devagar,
+              com carinho, e com muito amor no meio.
+            </p>
+
+            <p class="closing">
+              Feliz 3 meses, meu bem.<br />
+              Eu te amo.
+            </p>
+
+            <p class="signature">— o seu amor</p>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn-replay" id="btnReplay" type="button" aria-label="Ver de novo">↻</button>
+      <button class="btn-mute" id="btnMute" type="button" aria-label="Mutar música" hidden>🔊</button>
+    </section>
+  </main>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/quero.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
